@@ -9,6 +9,7 @@ Areas to investigate:
 * Testing of _stuff_
 * Email sending (using the Papercut local client: https://github.com/ChangemakerStudios/Papercut-SMTP)
 * FastEndpoints library (https://fast-endpoints.com/)
+* QuardClauses library (https://github.com/ardalis/GuardClauses)
 
 Maybe:
 * Package project as nuget and use locally
