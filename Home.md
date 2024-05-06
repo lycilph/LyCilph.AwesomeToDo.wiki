@@ -10,7 +10,7 @@ Areas to investigate:
 * Email sending (using the Papercut local client: https://github.com/ChangemakerStudios/Papercut-SMTP)
 * FastEndpoints library (https://fast-endpoints.com/)
 * QuardClauses library (https://github.com/ardalis/GuardClauses)
-* Use Http files in visual studio to test stuff
+* Use Http files in visual studio to test stuff (https://learn.microsoft.com/en-us/aspnet/core/test/http-files?view=aspnetcore-8.0#http-file-options)
 
 Maybe:
 * Package project as nuget and use locally
