@@ -9,3 +9,10 @@ Areas to investigate:
 * Testing of _stuff_
 * Email sending (using the Papercut local client: https://github.com/ChangemakerStudios/Papercut-SMTP)
 * FastEndpoints library (https://fast-endpoints.com/)
+
+Maybe:
+* Package project as nuget and use locally
+  * https://www.c-sharpcorner.com/article/how-to-create-and-test-nuget-package-locally-in-visual-studio-2022/
+  * https://learn.microsoft.com/en-us/nuget/quickstart/create-and-publish-a-package-using-visual-studio?tabs=netcore-cli
+* SharedKernel
+  * Commonly used stuff such as (extension methods, base classes etc.)
