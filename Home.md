@@ -10,6 +10,7 @@ Areas to investigate:
 * Email sending (using the Papercut local client: https://github.com/ChangemakerStudios/Papercut-SMTP)
 * FastEndpoints library (https://fast-endpoints.com/)
 * QuardClauses library (https://github.com/ardalis/GuardClauses)
+* Use Http files in visual studio to test stuff
 
 Maybe:
 * Package project as nuget and use locally
