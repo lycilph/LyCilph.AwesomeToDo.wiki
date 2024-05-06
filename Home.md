@@ -16,3 +16,4 @@ Maybe:
   * https://learn.microsoft.com/en-us/nuget/quickstart/create-and-publish-a-package-using-visual-studio?tabs=netcore-cli
 * SharedKernel
   * Commonly used stuff such as (extension methods, base classes etc.)
+  * Example from Ardelis (https://github.com/ardalis/Ardalis.SharedKernel)
