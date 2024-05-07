@@ -5,6 +5,7 @@ Using the following libraries:
   * https://learn.microsoft.com/en-us/dotnet/communitytoolkit/diagnostics/guard
 * FastEndpoints
   * https://fast-endpoints.com/
+  * Unit-testing: https://khalidabuhakmeh.com/testing-aspnet-core-fastendpoints
 * XUnit
 * ....
 
