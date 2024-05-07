@@ -7,3 +7,6 @@ Using the following libraries:
   * https://fast-endpoints.com/
 * XUnit
 * ....
+
+
+Add a blazor frontend
